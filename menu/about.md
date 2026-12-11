@@ -3,7 +3,7 @@ layout: page
 title: Bienvenido a mi blog, hecho con estilo Lagrange
 permalink: /about
 ---
-![Foto de Natalia Arce]()
+![Foto de Natalia Arce]({{ "/assets/img/perfil.png" | relative_url }})
 
 Me llamo Natalia Arce, este es mi gato Melo.  
 Soy alumna de 2º de ASIR, en este blog estoy documentando la práctica 2.1 sobre servidores WEB, contenedores y despliegue continuo.  
