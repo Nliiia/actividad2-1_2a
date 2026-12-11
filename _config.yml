@@ -25,7 +25,8 @@ description:	       'usando un tema personalizado'
 author:              'Natalia Arce'
 url:                 'https://nliiia.github.io'
 baseurl:             '/actividad2-1_2a'         
-
+github:
+  url:              'https://nliiia.github.io/actividad2-1_2a'
 # RSS 2.0 can be used instead of Atom by uncommenting following two lines
 #feed:
 #  path: rss-feed.xml

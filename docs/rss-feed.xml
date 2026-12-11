@@ -3,8 +3,8 @@
 	<channel>
 		<title>Apuntes de IAW</title>
 		<description>usando un tema personalizado</description>
-		<link></link>
-		<atom:link href="/rss-feed.xml" rel="self" type="application/rss+xml" />
+		<link>https://nliiia.github.io/actividad2-1_2a</link>
+		<atom:link href="https://nliiia.github.io/actividad2-1_2a/rss-feed.xml" rel="self" type="application/rss+xml" />
 		
 			<item>
 				<title>Apuntes de Markdown</title>
