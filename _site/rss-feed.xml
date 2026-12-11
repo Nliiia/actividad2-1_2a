@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+	<channel>
+		<title>Apuntes de IAW</title>
+		<description>usando un tema personalizado</description>
+		<link></link>
+		<atom:link href="/rss-feed.xml" rel="self" type="application/rss+xml" />
+		
+			<item>
+				<title>Apuntes de Markdown</title>
+				
+				
+					<description>&lt;h1 id=&quot;markdown-básico&quot;&gt;Markdown básico&lt;/h1&gt;
+&lt;p&gt;&lt;strong&gt;Algunos conceptos básicos de Markdown son:&lt;/strong&gt;&lt;/p&gt;
+</description>
+				
+				<pubDate>Tue, 01 Dec 2026 10:20:56 +0000</pubDate>
+				<link>http://actividad2-1-2b.s3-website-us-east-1.amazonaws.com/post-3</link>
+				<guid isPermaLink="true">http://actividad2-1-2b.s3-website-us-east-1.amazonaws.com/post-3</guid>
+			</item>
+		
+			<item>
+				<title>Apuntes de Git</title>
+				
+				
+					<description>&lt;h1 id=&quot;comandos-básicos&quot;&gt;Comandos Básicos&lt;/h1&gt;
+&lt;p&gt;&lt;strong&gt;Algunos comandos basicos de Git son:&lt;/strong&gt;&lt;/p&gt;
+</description>
+				
+				<pubDate>Wed, 18 Nov 2026 10:20:56 +0000</pubDate>
+				<link>http://actividad2-1-2b.s3-website-us-east-1.amazonaws.com/post-2</link>
+				<guid isPermaLink="true">http://actividad2-1-2b.s3-website-us-east-1.amazonaws.com/post-2</guid>
+			</item>
+		
+			<item>
+				<title>Bienvenido al blog de apuntes de Natalia</title>
+				
+				
+					<description>&lt;p&gt;Post de Bienvenida a mi Jekyll&lt;/p&gt;
+</description>
+				
+				<pubDate>Tue, 17 Nov 2026 10:20:56 +0000</pubDate>
+				<link>http://actividad2-1-2b.s3-website-us-east-1.amazonaws.com/bienvenido-jekyll</link>
+				<guid isPermaLink="true">http://actividad2-1-2b.s3-website-us-east-1.amazonaws.com/bienvenido-jekyll</guid>
+			</item>
+		
+	</channel>
+</rss>
