@@ -22,7 +22,9 @@ plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-t
 # Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
 title:		           'Apuntes de IAW'
 description:	       'usando un tema personalizado'
-author:              'Paul Le'
+author:              'Natalia Arce'
+url:                 'https://nliiia.github.io'
+baseurl:             '/actividad2-1_2a'         
 
 # RSS 2.0 can be used instead of Atom by uncommenting following two lines
 #feed:
