@@ -23,10 +23,19 @@ plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-t
 title:		           'Apuntes de IAW'
 description:	       'usando un tema personalizado'
 author:              'Natalia Arce'
-url:                 'https://nliiia.github.io'
-baseurl:             '/actividad2-1_2a'         
-github:
-  url:              'https://nliiia.github.io/actividad2-1_2a'
+url:                 ''
+baseurl:             ''
+destination: _site
+exclude:
+  - docs
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE.md 
+  - lagrange.gemspec       
+#github:
+#  url:              'https://nliiia.github.io/actividad2-1_2a'
 # RSS 2.0 can be used instead of Atom by uncommenting following two lines
 #feed:
 #  path: rss-feed.xml
